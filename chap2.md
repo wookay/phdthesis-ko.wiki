@@ -2,7 +2,7 @@
 \label{chap:2}
 
 The original numerical computing language was Fortran, short for
-``Formula Translating System'', released in 1957.
+'Formula Translating System', released in 1957.
 Since those early days, scientists have dreamed of writing high-level,
 generic formulas and having them translated automatically into low-level,
 efficient machine code, tailored to the particular data types they
@@ -47,10 +47,10 @@ consider a sufficiently critical argument.
 %Views of this are strongly shaped by what systems happen to exist,
 %and what people were exposed to as they learned to program.
 
-Some languages provide a ``convenient'' experience that is
-qualitatively different from ``inconvenient'' languages.
+Some languages provide a 'convenient' experience that is
+qualitatively different from 'inconvenient' languages.
 %We believe this can be made somewhat precise.
-A large part of ``convenience'' is the reduction of the amount you need to know
+A large part of 'convenience' is the reduction of the amount you need to know
 about any given piece of functionality in order to use it.
 This leads languages to adopt various forms of loose coupling,
 automation, and elision of software engineering distinctions that are
@@ -62,7 +62,7 @@ Type definitions and features for organizing large systems are
 de-emphasized.
 But functions are heavily emphasized, and the functions in these
 systems have a particular
-character one might describe as ``manifest'': you just call them,
+character one might describe as 'manifest': you just call them,
 interactively, and see what they do.
 This notion includes the following features:
 
@@ -70,7 +70,7 @@ This notion includes the following features:
 \begin{singlespace}
 \begin{itemize}
 \item Performing fairly large tasks in one function
-\item Minimal ``set up'' work to obtain suitable arguments
+\item Minimal 'set up' work to obtain suitable arguments
 \item No surrounding declarations
 \item Permissiveness in accepting many data types and attempting to
       automatically handle as many cases as possible
@@ -307,7 +307,7 @@ not to use languages that do this.
 A perennial debate occurs, for example, around the exact relationship
 between the notions of \emph{array}, \emph{matrix}, and \emph{tensor}.
 In MATLAB, scalars and $1\times 1$ matrices are indistinguishable.
-Informal interfaces, e.g.\ as provided by ``duck typing'', are a viable
+Informal interfaces, e.g.\ as provided by 'duck typing', are a viable
 way to share code among disciplines with different interpretations of
 key abstractions.
 %It is not too surprising that dynamic typing is popular in the
@@ -334,7 +334,7 @@ changes arise from subtle properties. These will be discussed in more
 detail in section~\ref{sec:linalg}.
 
 We must immediately acknowledge that static type systems provide
-mechanisms for dealing with ``dynamic'' variations like these.
+mechanisms for dealing with 'dynamic' variations like these.
 However, these mechanisms require deciding which distinctions
 will be made at the type level, and once the choice is made
 we are restricted in how objects of different types can be used.
@@ -388,8 +388,8 @@ function).
 \subsection{I/O and data-oriented programming}
 
 Inevitably there is a need to refer to a datatype at run time.
-A good example is file I/O, where you might want to say ``read $n$ double precision
-numbers from this file''.
+A good example is file I/O, where you might want to say 'read $n$ double precision
+numbers from this file'.
 In static languages the syntax and identifiers used to specify data types for
 these purposes are usually different from those used to specify ordinary types.
 A typical example is a constant like \texttt{MPI\_DOUBLE} \cite{snir1998mpi},
@@ -446,7 +446,7 @@ We will look at two examples: vectorization and data representation.
 % TODO MORE
 
 \iffalse
-%``Ducking'' the issue of typing is not really possible.
+%'Ducking' the issue of typing is not really possible.
 
 NumPy essentially adds an extra type system to Python (the
 \texttt{dtype} class).
@@ -486,11 +486,11 @@ array class (NumPy), which does not exist at the level of C, goes a long way.
 However, we wish to point out that in this picture, Python is not
 doing as much work as it might first appear.
 Python does not make it easier to implement the functionality inside NumPy,
-or other ``under the hood'' scientific libraries.
+or other 'under the hood' scientific libraries.
 In many cases it creates more work, through the need to write wrappers and
 interfaces for native code.
 
-%Merely being ``dynamic'' (e.g. Python) should not be considered
+%Merely being 'dynamic' (e.g. Python) should not be considered
 %the gold standard of flexibility.
 Although these systems permit tricks that can solve otherwise difficult
 programming problems, this is not always the kind of flexibility that is needed.
@@ -502,7 +502,7 @@ but rather powerful and descriptive organizing principles.
 \subsection{Vectorization}
 
 The attitude of vectorization proponents has been somewhat famously
-summarized as ``Life is too short to spend writing for loops.'' \cite{1998matlab}
+summarized as 'Life is too short to spend writing for loops.' \cite{1998matlab}
 The vectorized style has the following touted benefits:
 
 \begin{enumerate}
@@ -533,7 +533,7 @@ It is possible for an interpreter to be so slow that it cancels
 the advantage of optimized kernels for a range of realistic data sizes.
 
 The final reason, enabling advanced optimizations, is compelling.
-However at a certain point a ``vectorization bottleneck'' can be reached,
+However at a certain point a 'vectorization bottleneck' can be reached,
 where performance is limited by expressing computations in terms of
 in-memory arrays.
 Figure~\ref{fig:vecperf} compares the operation rate of three different
@@ -543,7 +543,7 @@ The solid line describes a naive algorithm, where each operation allocates
 a new array and fills it with one intermediate result (a total of three
 arrays are needed for the full evaluation).
 The dotted line algorithm is similar in spirit, except the three operations
-are ``fused'' into a single loop.
+are 'fused' into a single loop.
 Only one pass is made over the data and one new array is allocated.
 Naturally performance is much better in this case, and advanced array
 programming environments like APL \cite{APL} and ZPL \cite{ZPL} implement
@@ -673,7 +673,7 @@ example,
 
 It is often said that part of the usefulness of technical computing
 environments comes from having many functions, and important abstractions
-like matrices, ``built in''.
+like matrices, 'built in'.
 
 Built-in-ness often conflates two aspects:
 
@@ -700,7 +700,7 @@ order of magnitude or more), library writers cannot be sure whether users
 will find their code fast enough to be useful. How are we to teach people to
 program in the language?
 
-Psychologically, it may be difficult to accept a ``non standard'' extension
+Psychologically, it may be difficult to accept a 'non standard' extension
 that changes a language so fundamentally. There is a nagging, though perhaps
 totally unfounded, perception that something subtle may break. If indeed a
 bug arises due to the use of such an extension, a user is likely to conclude
@@ -719,7 +719,7 @@ use type annotations in my library?
 
 Dynamic dispatch mechanisms also make especially poor add-ons. Of course,
 every program makes decisions at run time, and so implements its own
-``dispatch'' to some extent. But these behaviors are inextensible; if
+'dispatch' to some extent. But these behaviors are inextensible; if
 language users do not agree on a reusable dispatch framework their code
 will not be composable.
 \fi
@@ -745,7 +745,7 @@ you can do.
 The data layouts used by static languages require some
 amount of metadata to describe, and manipulating this metadata
 at run time could have significant overhead.
-In the ``dynamic'' data model, even though everything is a pointer,
+In the 'dynamic' data model, even though everything is a pointer,
 at least the code \emph{knows} that everything is a pointer, and so
 does not waste time switching between different representations.
 
@@ -763,7 +763,7 @@ as a wrapper providing a heterogeneous array interface on top of
 a homogeneous array of varying type, even at the expense of
 extra dispatch and occasionally changing the representation.
 
-% ``storage strategies'' is simultaneously a great idea, and also a crack
+% 'storage strategies' is simultaneously a great idea, and also a crack
 % in the armor of typical dynamic languages big enough to tear them apart.
 
 In some sense, our work takes this idea to its logical conclusion:
@@ -815,7 +815,7 @@ but Julia's style of type-based dispatch helps.
 This will be discussed further in section~\ref{sec:stagedprogramming}.
 
 %domain-specific languages
-%``I've yet to hear anyone explain how you decide what are the boundaries of a 'domain-specific' language. Isn't the 'domain' mathematics and science itself?''
+%"I've yet to hear anyone explain how you decide what are the boundaries of a 'domain-specific' language. Isn't the 'domain' mathematics and science itself?"
 %https://existentialtype.wordpress.com/2013/07/22/there-is-such-a-thing-as-a-declarative-language/
 
 
@@ -830,12 +830,12 @@ are also cultural differences between programmers who understand
 machine details and want more control, and those who are happy to use
 defaults chosen by somebody else.
 We will argue that it is possible to
-%``easy polymorphism''
+%'easy polymorphism''
 blend these styles, creating an effective compromise
 between the two camps.
-Evan Miller expressed this well as ``getting disparate groups of
+Evan Miller expressed this well as "getting disparate groups of
 programmers to code in the same language...With Julia, it's the domain experts
-and the speed freaks.'' \cite{evanmiller}
+and the speed freaks." \cite{evanmiller}
 
 This cultural difference often appears in the
 form of a decision about what to express at the type level.
